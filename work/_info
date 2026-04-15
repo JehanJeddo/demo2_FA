@@ -1,0 +1,58 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/FPGA_demo/T09/demo1_xor
+vdemo2_FA
+Z0 !s110 1776239542
+!i10b 1
+!s100 C_S4ok5nnb1XK0S[Cf[;^2
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IFYPmco?60@oD>@JPOV<;L0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/FPGA_demo/T09/demo2_FA
+w1776239297
+8C:/FPGA_demo/T09/demo2_FA/full_adder.v
+FC:/FPGA_demo/T09/demo2_FA/full_adder.v
+!i122 0
+L0 17 19
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776239542.000000
+!s107 C:/FPGA_demo/T09/demo2_FA/full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_demo/T09/demo2_FA/full_adder.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+ndemo2_@f@a
+vtestbench
+R0
+!i10b 1
+!s100 UTTNCTn1m]d6Ln_NRPaA;3
+R1
+IMo4`hUjTKQQ:5?<fTHmYZ2
+R2
+R3
+w1776239428
+8C:/FPGA_demo/T09/demo2_FA/testbench.v
+FC:/FPGA_demo/T09/demo2_FA/testbench.v
+!i122 1
+L0 3 33
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/FPGA_demo/T09/demo2_FA/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/FPGA_demo/T09/demo2_FA/testbench.v|
+!i113 1
+R6
+R7
